@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- EDICIÓN: aquí se cambia el título que aparece en la pestaña. -->
+    <title>Registro | Musa de Temporada</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header class="navbar barra-tienda px-4">
+        <!-- EDICIÓN: mantén el nombre igual en todas las páginas. -->
+        <a class="navbar-brand marca" href="index.html">Musa de Temporada</a>
+        <a class="btn btn-outline-light" href="login.html">Iniciar sesión</a>
+    </header>
+
+    <main class="container">
+        <section class="caja-formulario">
+            <h1 class="h3 text-center mb-4">Crear cuenta</h1>
+            <p class="text-center">Regístrate para entrar a nuestra tienda.</p>
+
+            <!-- Los IDs de estos campos se usan en js/registro.js. -->
+            <form id="formulario">
+                <label class="form-label" for="nombre">Nombre</label>
+                <input class="form-control mb-3" id="nombre" type="text" required>
+
+                <label class="form-label" for="correo">Correo electrónico</label>
+                <input class="form-control mb-3" id="correo" type="email" required>
+
+                <label class="form-label" for="contrasenia">Contraseña</label>
+                <input class="form-control mb-3" id="contrasenia" type="password" required>
+
+                <label class="form-label" for="rol">Tipo de usuario</label>
+                <select class="form-select mb-3" id="rol" required>
+                    <option value="cliente">Cliente</option>
+                    <option value="administrador">Administrador</option>
+                </select>
+
+                <button class="btn boton-tienda w-100" type="submit">Registrarme</button>
+            </form>
+
+            <p id="resultado" class="mt-3 text-center"></p>
+        </section>
+    </main>
+
+    <footer class="pie-tienda">Musa de Temporada | Moda que acompaña tu año</footer>
+
+    <script src="js/sha256.js"></script>
+    <script src="js/registro.js"></script>
+</body>
+</html>

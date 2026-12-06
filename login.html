@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión | Musa de Temporada</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header class="navbar barra-tienda px-4">
+        <!-- EDICIÓN: conserva el mismo nombre de marca en todas las páginas. -->
+        <a class="navbar-brand marca" href="index.html">Musa de Temporada</a>
+        <a class="btn btn-outline-light" href="index.html">Crear cuenta</a>
+    </header>
+
+    <main class="container">
+        <section class="caja-formulario">
+            <h1 class="h3 text-center mb-4">Iniciar sesión</h1>
+
+            <!-- Estos IDs se usan en js/login.js. -->
+            <form id="formulario">
+                <label class="form-label" for="correo">Correo electrónico</label>
+                <input class="form-control mb-3" id="correo" type="email" required>
+
+                <label class="form-label" for="contrasenia">Contraseña</label>
+                <input class="form-control mb-3" id="contrasenia" type="password" required>
+
+                <button class="btn boton-tienda w-100" type="submit">Ingresar</button>
+            </form>
+
+            <p id="resultado" class="mt-3 text-center"></p>
+        </section>
+    </main>
+
+    <footer class="pie-tienda">Musa de Temporada | Moda que acompaña tu año</footer>
+
+    <!-- El archivo de SHA-256 debe cargarse antes de login.js. -->
+    <script src="js/sha256.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administración | Musa de Temporada</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header class="navbar barra-tienda px-4">
+        <!-- EDICIÓN: conserva el mismo nombre en todas las páginas. -->
+        <a class="navbar-brand marca" href="admin.html">Musa de Temporada</a>
+
+        <nav class="ms-auto d-flex align-items-center">
+            <span id="usuario" class="text-light me-3"></span>
+            <a class="enlace-nav me-3" href="soporte.html">Mi perfil / ayuda</a>
+            <button id="cerrarSesion" class="btn btn-outline-light">Salir</button>
+        </nav>
+    </header>
+
+    <main class="container my-4">
+        <h1 class="h2">Listado general de productos</h1>
+        <p>Vista para administración.</p>
+
+        <!-- admin.js dibuja aquí los productos consultados desde la API. -->
+        <article id="productos" class="row g-4"></article>
+    </main>
+
+    <footer class="pie-tienda">
+        Musa de Temporada | Panel de administración
+    </footer>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bolsa | Musa de Temporada</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header class="navbar barra-tienda px-4">
+        <!-- EDICIÓN: conserva el mismo nombre en todas las páginas. -->
+        <a class="navbar-brand marca" href="tienda.html">Musa de Temporada</a>
+
+        <nav class="ms-auto d-flex align-items-center">
+            <span id="usuario" class="text-light me-3"></span>
+            <a class="enlace-nav me-3" href="soporte.html">Mi perfil / ayuda</a>
+            <button id="cerrarSesion" class="btn btn-outline-light">Salir</button>
+        </nav>
+    </header>
+
+    <main class="container my-4">
+        <h1 class="h2">
+            Mi bolsa <span id="carrito" class="fs-5"></span>
+        </h1>
+
+        <!-- carrito.js dibuja aquí los productos y los subtotales. -->
+        <article id="contenidoCarrito" class="mt-4"></article>
+
+        <button id="vaciarBtn" class="btn btn-danger mt-3">Vaciar bolsa</button>
+
+        <p class="mt-4">
+            <a href="tienda.html">Seguir viendo prendas</a>
+        </p>
+    </main>
+
+    <footer class="pie-tienda">
+        Musa de Temporada | Moda que acompaña tu año
+    </footer>
+
+    <script src="js/carrito.js"></script>
+</body>
+</html>

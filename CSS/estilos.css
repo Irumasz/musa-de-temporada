@@ -1,0 +1,165 @@
+/* ESTILOS GENERALES */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f2efe9;
+    color: #292b2a;
+    font-size: 16px;
+}
+
+.barra-tienda{
+    background-color: #252a28;
+    padding: 10px 20px;
+}
+
+.marca{
+    color: #f7f1e8;
+    font-size: 1.3rem;
+}
+
+.enlace-nav{
+    color: #f7f1e8;
+}
+
+.boton-carrito{
+    color: #252a28;
+    background-color: #f7f1e8;
+    border-radius: 20px;
+    padding: 8px 16px;
+}
+
+.portada{
+    background-color: #ded6ca;
+    padding: 48px;
+    margin: 20px auto;
+    border-radius: 4px;
+}
+
+.portada h1{
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.portada p{
+    width: 70%;
+}
+
+.texto-sobrelinea{
+    color: #745b4b;
+    font-size: 0.75rem;
+}
+
+.etiqueta-ambiente{
+    display: inline-block;
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 7px 14px;
+    margin-top: 12px;
+}
+
+.filtros-tienda{
+    background-color: #fff;
+    border: 1px solid #8b6957;
+    padding: 22px;
+}
+
+.tarjeta-producto{
+    background-color: #fff;
+    border: 1px solid #b9aa98;
+    border-radius: 3px;
+}
+
+.tarjeta-producto img{
+    height: 220px;
+    object-fit: contain;
+    background-color: #fff;
+}
+
+.titulo-producto{
+    margin-bottom: 10px;
+}
+
+.etiqueta-temporadas{
+    color: #6a625a;
+    font-size: 0.85rem;
+}
+
+.precio-producto{
+    font-size: 1.15rem;
+}
+
+.boton-tienda{
+    background-color: #252a28;
+    color: #fff;
+    border: none;
+}
+
+.caja-formulario{
+    width: 90%;
+    border: 1px solid #b9aa98;
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 25px;
+    margin: 30px auto;
+}
+
+.pie-tienda{
+    background-color: #252a28;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    margin-top: 45px;
+}
+
+/* EDICIÓN: cambia los colores de cada estación en este bloque. */
+body.ambiente-primavera{
+    background-color: #eef3e8;
+}
+
+body.ambiente-primavera .barra-tienda{
+    background-color: #405b45;
+}
+
+body.ambiente-primavera .portada{
+    background-color: #d8e7d1;
+}
+
+body.ambiente-verano{
+    background-color: #fff5df;
+}
+
+body.ambiente-verano .barra-tienda{
+    background-color: #76502b;
+}
+
+body.ambiente-verano .portada{
+    background-color: #f6d996;
+}
+
+body.ambiente-otono{
+    background-color: #f4e9df;
+}
+
+body.ambiente-otono .barra-tienda{
+    background-color: #633d31;
+}
+
+body.ambiente-otono .portada{
+    background-color: #dfb49a;
+}
+
+body.ambiente-invierno{
+    background-color: #eaf0f4;
+}
+
+body.ambiente-invierno .barra-tienda{
+    background-color: #34495a;
+}
+
+body.ambiente-invierno .portada{
+    background-color: #c8d9e4;
+}

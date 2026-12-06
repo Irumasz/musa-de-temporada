@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soporte | Musa de Temporada</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header class="navbar barra-tienda px-4">
+        <!-- EDICIÓN: conserva el mismo nombre en todas las páginas. -->
+        <a class="navbar-brand marca" href="index.html">Musa de Temporada</a>
+
+        <nav class="ms-auto d-flex align-items-center">
+            <span id="usuario" class="text-light me-3"></span>
+            <a id="volver" class="btn btn-outline-light me-2" href="login.html">Volver</a>
+            <button id="cerrarSesion" class="btn btn-outline-light">Salir</button>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <section class="caja-formulario">
+            <h1 class="h3">Soporte y perfil</h1>
+            <p>Hola, <strong id="nombreUsuario"></strong>. ¿En qué podemos ayudarte?</p>
+
+            <form id="formularioSoporte">
+                <label class="form-label" for="asunto">Asunto</label>
+                <input class="form-control mb-3" id="asunto" type="text" required>
+
+                <label class="form-label" for="mensaje">Mensaje</label>
+                <textarea class="form-control mb-3" id="mensaje" rows="4" required></textarea>
+
+                <button class="btn boton-tienda" type="submit">Enviar mensaje</button>
+            </form>
+
+            <p id="resultado" class="mt-3"></p>
+        </section>
+    </main>
+
+    <footer class="pie-tienda">
+        Musa de Temporada | Estamos para ayudarte
+    </footer>
+
+    <script src="js/soporte.js"></script>
+</body>
+</html>

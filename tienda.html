@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tienda | Musa de Temporada</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+
+<body>
+    <header class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
+        <a class="navbar-brand" href="tienda.html">Musa de Temporada</a>
+
+        <nav class="ms-auto d-flex align-items-center text-light">
+            <span id="usuario" class="me-3">👋 Usuario</span>
+            <a href="carrito.html" class="btn btn-outline-light">
+                🛒 Carrito <span id="carrito">0</span>
+            </a>
+        </nav>
+    </header>
+
+    <section class="container my-4">
+        <h2 class="mb-4">Catálogo de ropa para mujer</h2>
+
+        <article class="row mb-4">
+            <div class="col-md-4 mb-2">
+                <input id="filtro"
+                       class="form-control"
+                       type="text"
+                       placeholder="Filtrar por nombre...">
+            </div>
+
+            <div class="col-md-4 mb-2">
+                <select id="categoriaSelect" class="form-select">
+                    <option value="todas">Todas las categorías</option>
+                    <option value="abrigos">Abrigos</option>
+                    <option value="conjuntos">Conjuntos</option>
+                    <option value="vestidos">Vestidos</option>
+                </select>
+            </div>
+
+            <div class="col-md-4 mb-2">
+                <select id="temporadaSelect" class="form-select">
+                    <option value="todas">Todas las temporadas</option>
+                    <option value="primavera">Primavera</option>
+                    <option value="verano">Verano</option>
+                    <option value="otono">Otoño</option>
+                    <option value="invierno">Invierno</option>
+                </select>
+            </div>
+        </article>
+
+        <article id="productos" class="row g-4"></article>
+    </section>
+
+    <script src="js/tienda.js"></script>
+</body>
+</html>

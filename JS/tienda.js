@@ -96,6 +96,9 @@ const filtro = document.getElementById('filtro');
 const categoriaSelect = document.getElementById('categoriaSelect');
 const temporadaSelect = document.getElementById('temporadaSelect');
 const carrito = JSON.parse(sessionStorage.getItem('carrito') || '[]');
+const usuario = JSON.parse(sessionStorage.getItem('usuario') || 'null');
+
+document.getElementById('usuario').innerText = '👋 Hola, ' + usuario.nombre;
 
 // Muestra un color de fondo según la temporada seleccionada.
 function cambiarAmbiente(temporada) {

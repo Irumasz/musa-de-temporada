@@ -10,7 +10,7 @@ if(!usuario || usuario.rol !== 'cliente'){
     if(estacion && estacion !== 'todas')
         document.body.classList.add('ambiente-' + estacion);
 
-    document.getElementById('usuario').innerText = 'Hola, ' + usuario.nombre;
+    document.getElementById('usuario').innerText = '👋 Hola, ' + usuario.nombre;
 
     document.getElementById('cerrarSesion').addEventListener('click', () => {
         sessionStorage.removeItem('usuario');

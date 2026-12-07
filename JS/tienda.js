@@ -224,7 +224,60 @@ const productosTienda = [
         temporada: 'verano',
         description: 'Hechos para días de sol y planes sin prisa.'
     },
-
+    {
+        id:26,
+        title: 'Vestido cafe acampanado',
+        price: 850,
+        image: 'img/v_otono.jpg',
+        categoria: 'vestidos',
+        temporada: 'otono',
+        description: 'Mantén tu temperatura sin perder el estilo.'
+    },
+    {
+        id:27,
+        title: 'Vestido cafe cuello cuadrado',
+        price: 800,
+        image: 'img/v_otonoA.jpg',
+        categoria: 'vestidos',
+        temporada: 'otono',
+        description: 'Vibra con los tonos de la temporada y disfruta.'
+    },
+    {
+        id:28,
+        title: 'Vestido suelto tono café',
+        price: 879,
+        image: 'img/v_otonoB.jpg',
+        categoria: 'vestidos',
+        temporada: 'otono',
+        description: 'Siente la libertad de vestir bien.'
+    },
+    {
+        id:29,
+        title: 'Vestido blanco ajustado',
+        price: 950,
+        image: 'img/v_invierno.jpg',
+        categoria: 'vestidos',
+        temporada: 'invierno',
+        description: 'Disfruta la comodidad y la temperatura.'
+    },
+    {
+        id:30,
+        title: 'Vestido blanco largo caida libre',
+        price: 1205,
+        image: 'img/v_inviernoA.jpg',
+        categoria: 'vestidos',
+        temporada: 'invierno',
+        description: 'Viste a la moda y con mucha comodidad.'
+    },
+    {
+        id:31,
+        title: 'Vestido cafe largo',
+        price: 1150,
+        image: 'img/v_inviernoB.jpg',
+        categoria: 'vestidos',
+        temporada: 'invierno',
+        description: 'Se libre al usar este vestido que te da libertad.'
+    }
 ];
 
 const contenedor = document.getElementById('productos');

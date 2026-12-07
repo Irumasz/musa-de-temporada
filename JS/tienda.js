@@ -66,7 +66,7 @@ const productosTienda = [
         id: 8,
         title: 'Abrigo verde militar',
         price: 750,
-        image: 'img/a_otono',
+        image: 'img/a_otono.jpg',
         categoria: 'abrigos',
         temporada: 'otono',
         description: 'Abrigo formal listo para esa ocasión especial.'

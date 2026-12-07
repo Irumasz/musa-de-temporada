@@ -64,13 +64,167 @@ const productosTienda = [
     },
     {
         id: 8,
-        title: 'Abrigo verde militar',
+        title: 'Atuendo fresco con bolso grande',
+        price: 1099,
+        image: 'img/look-verano.png',
+        categoria: 'conjuntos',
+        temporada: 'verano',
+        description: 'Atuendo sencillo para verano.'
+    },
+    {
+        id: 9,
+        title: 'Vestido azul largo y fresco',
+        price: 899,
+        image: 'img/vestido-azul.png',
+        categoria: 'vestidos',
+        temporada: 'verano',
+        description: 'Atuendo sofisticado para el día.'
+    },
+    {
+        id: 10,
+        title: 'Vestido verde largo y fresco',
+        price: 1099,
+        image: 'img/conjunto-primavera.png',
+        categoria: 'conjuntos',
+        temporada: 'primavera',
+        description: 'Atuendo sofisticado para el día.'
+    },
+    {   
+        id:11,
+        title: 'Blazer verde militar',
         price: 750,
         image: 'img/a_otono.jpg',
         categoria: 'abrigos',
         temporada: 'otono',
         description: 'Abrigo formal listo para esa ocasión especial.'
-    }
+    },
+    {
+        id:12,
+        title: 'Abrigo blanco tejido',
+        price: 639,
+        image: 'img/a_otonoA.jpg',
+        categoria: 'abrigos',
+        temporada: 'otono',
+        description: 'Para un estilo casual, sin pasar frio.'
+    },
+    {
+        id:13,
+        title: 'Blazer estilo gabardina',
+        price: 799,
+        image: 'img/a_otonoB.jpg',
+        categoria: 'abrigos',
+        temporada: 'otono',
+        description: 'Tono café para no perder estilo.'
+    },
+    {
+        id:14,
+        title: 'Abrigo con caida',
+        price: 679,
+        image: 'img/a_otonoH.jpg',
+        categoria: 'abrigos',
+        temporada: 'otono',
+        description: 'Sé casual, viste magnifica con este abrigo para el otoño.'
+    },
+    {
+        id:15,
+        title: 'Suéter con rayas',
+        price: 420,
+        image: 'img/a_otonoR.jpg',
+        categoria: 'abrigos',
+        temporada: 'otono',
+        description: 'Viste a la moda con este suéter de rayas.'
+    },
+    {
+        id:16,
+        title: 'Mezclilla con camisa y deportivos',
+        price: 2033,
+        image: 'img/c_verano.jpg',
+        categoria: 'conjuntos',
+        temporada: 'verano',
+        description: 'Vive tu estilo con esos tonos verdes veraniegos.'
+    },
+    {
+        id:17,
+        title: 'Falda de mezclilla con blusa farol',
+        price: 1650,
+        image: 'img/c_veranoF.jpg',
+        categoria: 'conjuntos',
+        temporada: 'verano',
+        description: 'Luce increíble y fresca con tonos rosáeceos.'
+    },
+    {
+        id:18,
+        title: 'Short claro con camisa casual',
+        price: 1789,
+        image: 'img/c_veranoS.jpg',
+        categoria: 'conjuntos',
+        temporada: 'verano',
+        description: 'Disfruta cada paso y sientete libre.'
+    },
+    {
+        id:19,
+        title: 'Conjunto completo verde pistache',
+        price: 3150,
+        image: 'img/c_veranoZ.jpg',
+        categoria: 'conjuntos',
+        temporada: 'verano',
+        description: 'No te dificultes escogiendo, sientete libre de decidir.'
+    },
+    {
+        id:20,
+        title: 'Mezclilla con camisa oscura y fondo',
+        price: 1650,
+        image: 'img/conjunto_verano.jpg',
+        categoria: 'conjuntos',
+        temporada: 'verano',
+        description: 'Inspira y respira con este conjunto que no podrás dejar de usar.'
+    },
+    {
+        id:21,
+        title: 'Vestido verde fresco',
+        price: 560,
+        image: 'img/v_verano.jpg',
+        categoria: 'vestidos',
+        temporada: 'verano',
+        description: 'Tu look de verano empieza aquí.'
+    },
+    {
+        id:22,
+        title: 'Vestido amarillo corto',
+        price: 650,
+        image: 'img/v_veranoA.jpg',
+        categoria: 'vestidos',
+        temporada: 'verano',
+        description: 'Sol, brisa y el vestido perfecto.'
+    },
+    {
+        id:23,
+        title: 'Vestido floreado desnivelado',
+        price: 650,
+        image: 'img/v_veranoF.jpg',
+        categoria: 'vestidos',
+        temporada: 'verano',
+        description: 'Estilo sin esfuerzo, todo el día.'
+    },
+    {
+        id:24,
+        title: 'Vestido largo - tirantes',
+        price: 600,
+        image: 'img/v_veranoL.jpg',
+        categoria: 'vestidos',
+        temporada: 'verano',
+        description: 'Menos complicaciones, más verano.'
+    },
+    {
+        id:25,
+        title: 'Vestido mezclilla corto',
+        price: 700,
+        image: 'img/v_veranoM.jpg',
+        categoria: 'vestidos',
+        temporada: 'verano',
+        description: 'Hechos para días de sol y planes sin prisa.'
+    },
+
 ];
 
 const contenedor = document.getElementById('productos');

@@ -23,6 +23,8 @@ let ingresar = function(e){
         // EDICIÓN: define aquí a qué página llega cada rol.
         if(usuario.rol === 'administrador')
             window.location.href = 'admin.html';
+        else if(usuario.rol == 'soporte')
+            window.location.href = 'soporte.html';
         else
             window.location.href = 'tienda.html';
     }else{

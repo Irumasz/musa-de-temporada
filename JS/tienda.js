@@ -61,6 +61,33 @@ const productosTienda = [
         categoria: 'vestidos',
         temporada: 'primavera',
         description: 'Vestido de cuadros para un día cálido.'
+    },
+    {
+        id: 8,
+        title: 'Atuendo fresco con bolso grande',
+        price: 1099,
+        image: 'img/look-verano.png',
+        categoria: 'conjuntos',
+        temporada: 'verano',
+        description: 'Atuendo sencillo para verano.'
+    },
+    {
+        id: 9,
+        title: 'Vestido azul largo y fresco',
+        price: 899,
+        image: 'img/vestido-azul.png',
+        categoria: 'vestidos',
+        temporada: 'verano',
+        description: 'Atuendo sofisticado para el día.'
+    },
+    {
+        id: 10,
+        title: 'Vestido verde largo y fresco',
+        price: 1099,
+        image: 'img/conjunto-primavera.png',
+        categoria: 'conjuntos',
+        temporada: 'primavera',
+        description: 'Atuendo sofisticado para el día.'
     }
 ];
 

@@ -61,6 +61,15 @@ const productosTienda = [
         categoria: 'vestidos',
         temporada: 'primavera',
         description: 'Vestido de cuadros para un día cálido.'
+    },
+    {
+        id: 8,
+        title: 'Abrigo verde militar',
+        price: 750,
+        image: 'img/a_otono',
+        categoria: 'abrigos',
+        temporada: 'otono',
+        description: 'Abrigo formal listo para esa ocasión especial.'
     }
 ];
 

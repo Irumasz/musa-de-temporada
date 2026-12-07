@@ -52,6 +52,30 @@ const productosTienda = [
         image: 'img/vestido-cuadros.jpg',
         categoria: 'Vestidos',
         temporada: 'Primavera'
+    },
+    {
+        title: 'Atuendo fresco con bolso grande',
+        price: 1099,
+        image: 'img/look-verano.png',
+        categoria: 'conjuntos',
+        temporada: 'verano',
+        description: 'Atuendo sencillo para verano.'
+    },
+    {
+        title: 'Vestido azul largo y fresco',
+        price: 899,
+        image: 'img/vestido-azul.png',
+        categoria: 'vestidos',
+        temporada: 'verano',
+        description: 'Atuendo sofisticado para el día.'
+    },
+    {
+        title: 'Vestido verde largo y fresco',
+        price: 1099,
+        image: 'img/conjunto-primavera.png',
+        categoria: 'conjuntos',
+        temporada: 'primavera',
+        description: 'Atuendo sofisticado para el día.'
     }
 ];
 
@@ -60,7 +84,7 @@ if (!usuario || usuario.rol !== 'administrador') {
     window.location.href = 'login.html';
 } else {
     document.getElementById('usuario').innerText =
-        'Hola, ' + usuario.nombre;
+        '👋 Hola, ' + usuario.nombre;
 
     document.getElementById('cerrarSesion').addEventListener('click', () => {
         sessionStorage.removeItem('usuario');
